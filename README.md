@@ -876,3 +876,10 @@ If the library is useful, consider starring the repository.
 **Project information from the original overview:** v2.1 | February 2024 | [MIT License](LICENSE) | 89+ prompts | 165,000+ Chinese characters.
 
 [Back to English](#en) | [返回中文](#zh-cn)
+
+
+## 🏢 Internal Open Source
+This project is for internal use only.
+External distribution and commercial use are forbidden.
+## 📮 Contact
+Reach maintainer for access and support.
